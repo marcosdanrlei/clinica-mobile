@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Essesncial Protese lab</title>
+  <!-- Importa o CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <div class="container header-container">
+      <h1>Essesncial Protese lab</h1>
+
+      <!-- Botão de menu mobile -->
+      <button id="menu-toggle">☰</button>
+
+      <!-- Navegação -->
+      <nav id="menu">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#precos">Preços</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Seção principal -->
+  <main>
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+      <div class="container">
+        <h2>Cuide do seu sorriso com qualidade e confiança</h2>
+        <p>Oferecemos soluções modernas em próteses odontológicas, com conforto e estética.</p>
+        <a href="#precos" class="btn">Ver Tabela de Preços</a>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="servicos">
+      <div class="container">
+        <h2>Nossos Serviços</h2>
+        <div class="cards">
+          <div class="card"><h3>Prótese Total</h3><p>Indicada para quem perdeu todos os dentes.</p></div>
+          <div class="card"><h3>Prótese Parcial</h3><p>Substitui dentes ausentes com estrutura metálica removível.</p></div>
+          <div class="card"><h3>Prótese Fixa</h3><p>Substitui dentes perdidos de forma permanente.</p></div>
+          <div class="card"><h3>Sobre Implante</h3><p>Alta estabilidade e conforto, com aparência natural.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria com Carrossel -->
+    <section id="galeria" class="galeria">
+      <div class="container">
+        <h2>Galeria de Sorrisos</h2>
+        <div class="carousel">
+          <button class="prev">&#10094;</button>
+          <div class="carousel-images">
+            <img src="https://placehold.co/800x500?text=Antes+e+Depois+1" alt="Foto 1">
+            <img src="https://placehold.co/800x500?text=Antes+e+Depois+2" alt="Foto 2">
+            <img src="https://placehold.co/800x500?text=Antes+e+Depois+3" alt="Foto 3">
+            <img src="https://placehold.co/800x500?text=Antes+e+Depois+4" alt="Foto 4">
+          </div>
+          <button class="next">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabela de Preços -->
+    <section id="precos" class="precos">
+      <div class="container">
+        <h2>Tabela de Preços</h2>
+        <table>
+          <thead>
+            <tr><th>Tipo de Prótese</th><th>Preço</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Prótese Total</td><td>R$ 800,00</td></tr>
+            <tr><td>Prótese Parcial</td><td>R$ 600,00</td></tr>
+            <tr><td>Prótese Fixa</td><td>R$ 1.200,00</td></tr>
+            <tr><td>Sobre Implante</td><td>R$ 2.500,00</td></tr>
+            <tr><td>Placa de Mordida</td><td>R$ 400,00</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato">
+      <div class="container">
+        <h2>Entre em Contato</h2>
+        <form>
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" required>
+
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" required>
+
+          <label for="mensagem">Mensagem:</label>
+          <textarea id="mensagem" rows="4" required></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Essesncial Protese lab | Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Importa o JS -->
+  <script src="script.js"></script>
+</body>
+</html>
